@@ -1,10 +1,7 @@
 # 📧 Spam Email Detection
  
 A machine learning web application that classifies email messages as **Spam** or **Ham (Not Spam)** using Natural Language Processing and a Multinomial Naive Bayes classifier, deployed with an interactive Streamlit interface.
- 
-🔗 **Live Demo:** (https://anushkachand-spam-email-detection-app-ynidae.streamlit.app)
- 
----
+
  
 ## 📌 Overview
  
@@ -27,52 +24,11 @@ This project builds a text classification pipeline that analyzes the content of 
 | Web Framework         | Streamlit              |
 | Libraries             | scikit-learn, pandas, numpy, nltk |
  
-## 📂 Project Structure
+
  
-```
-Spam_Email_Detection/
-├── app.py                          # Streamlit web application
-├── Spam_Email_Dectection (1).ipynb # Notebook: data prep, training & evaluation
-├── model.pkl                       # Trained Naive Bayes model
-├── vectorizer.pkl                  # Fitted TF-IDF vectorizer
-├── spam.csv                        # Dataset used for training
-├── requirements.txt                # Project dependencies
-└── README.md                       # Project documentation
+nts.txt
 ```
  
-## 🚀 Getting Started
- 
-### Prerequisites
- 
-- Python 3.8 or higher
-- pip
-### Installation
- 
-1. **Clone the repository**
-```bash
-   git clone https://github.com/Anushkachand/Spam_Email_Detection.git
-   cd Spam_Email_Detection
-```
- 
-2. **Create a virtual environment (recommended)**
-```bash
-   python -m venv venv
-   source venv/bin/activate      # On Windows: venv\Scripts\activate
-```
- 
-3. **Install dependencies**
-```bash
-   pip install -r requirements.txt
-```
- 
-### Running the App
- 
-```bash
-streamlit run app.py
-```
- https://anushkachand-spam-email-detection-app-ynidae.streamlit.app
- 
-The app will open automatically in your browser at `http://localhost:8501`.
  
 ## 💡 Usage
  
@@ -86,22 +42,7 @@ The app will open automatically in your browser at `http://localhost:8501`.
 - **Algorithm:** Multinomial Naive Bayes, well-suited for text classification tasks with discrete features such as word counts
 - **Training data:** `spam.csv`, a labeled dataset of spam and ham messages
 - **Artifacts:** The trained model (`model.pkl`) and vectorizer (`vectorizer.pkl`) are saved and loaded directly by the app for inference
-To retrain or experiment with the model, open `Spam_Email_Dectection (1).ipynb` in Jupyter Notebook or JupyterLab.
  
-## 🤝 Contributing
- 
-Contributions are welcome! If you'd like to improve this project:
- 
-1. Fork the repository
-2. Create a new branch (`git checkout -b feature/your-feature`)
-3. Commit your changes (`git commit -m "Add your feature"`)
-4. Push to the branch (`git push origin feature/your-feature`)
-5. Open a Pull Request
-## 📄 License
- 
-This project currently has no license specified. Feel free to reach out to the repository owner if you intend to reuse or distribute this code.
- 
-## 👤 Author
  
 **Anushka Chand**
 [GitHub Profile](https://github.com/Anushkachand)
