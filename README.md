@@ -34,7 +34,7 @@ This project builds a text classification pipeline that analyzes the content of 
 ## 🧠 Model Details
  
 - **Preprocessing:** Text cleaning and vectorization using TF-IDF
-- **Algorithm:** Multinomial Naive Bayes, well-suited for text classification tasks with discrete features such as word counts
+- **Algorithm:** Multinomial Naive Bayes, well-suited for text classification tasks with discrete features
 - **Training data:** `spam.csv`, a labeled dataset of spam and ham messages
 - **Artifacts:** The trained model (`model.pkl`) and vectorizer (`vectorizer.pkl`) are saved and loaded directly by the app for inference
  
