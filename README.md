@@ -23,12 +23,7 @@ This project builds a text classification pipeline that analyzes the content of 
 | Feature Extraction    | TF-IDF Vectorizer      |
 | Web Framework         | Streamlit              |
 | Libraries             | scikit-learn, pandas, numpy, nltk |
- 
 
- 
-nts.txt
-```
- 
  
 ## 💡 Usage
  
@@ -44,9 +39,4 @@ nts.txt
 - **Artifacts:** The trained model (`model.pkl`) and vectorizer (`vectorizer.pkl`) are saved and loaded directly by the app for inference
  
  
-**Anushka Chand**
-[GitHub Profile](https://github.com/Anushkachand)
- 
----
- 
-⭐ If you find this project useful, consider giving it a star on GitHub!
+
